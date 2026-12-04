@@ -1,10 +1,9 @@
 # 天翼云盘签到记录
 
-**最后更新:** 2026-12-03 23:56:38 CST
+**最后更新:** 2026-12-04 11:13:07 CST
 
 ## 签到详情
 
-[2026-12-03 23:56:41] [ERROR] HTTPError: Response code 429 (Too Many Requests)
-    at Request.<anonymous> (/home/runner/work/189pan/189pan/node_modules/got/dist/source/as-promise/index.js:117:42)
-    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
-签到失败: Can not get session.
+登录成功! 账号 136****0330@189.cn，个人容量 2126.18 GB（已用 143.71 GB，剩余 1982.47 GB）
+签到成功! 获得 84M 空间
+所有账户处理完成！
